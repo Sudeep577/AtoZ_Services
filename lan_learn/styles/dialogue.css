@@ -130,11 +130,23 @@
     background-color: #fffbe6;
     color: #333;
     margin-bottom: 20px;
+    margin-right: 10px;
     cursor: pointer;
 }
 
 .conversation-selector:hover {
     border-color: #ffa500;
+}
+
+/* Situation Selector - slightly wider */
+#situation-selector {
+    width: 250px;
+    border-color: #10b981;
+    background-color: #f0fdf4;
+}
+
+#situation-selector:hover {
+    border-color: #059669;
 }
 
 /* Speed Control */
@@ -164,6 +176,36 @@
     text-align: right;
     font-weight: 700;
     color: #0f172a;
+}
+
+.ai-speed-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    user-select: none;
+    margin-left: 10px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.ai-speed-toggle:hover {
+    background-color: rgba(16, 185, 129, 0.1);
+}
+
+.ai-speed-toggle input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #10b981;
+}
+
+.ai-speed-label {
+    font-weight: 600;
+    color: #0f172a;
+    font-size: 0.9rem;
+    white-space: nowrap;
 }
 
 /* Conversation Block */

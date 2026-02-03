@@ -145,10 +145,18 @@
             Language Learning - <span id="current-language">English</span>
           </h1>
 
-          <!-- Conversation Selector -->
-          <select class="conversation-selector" id="conversation-selector">
-            <option value="0">Select Conversation</option>
-          </select>
+          <!-- Selectors Container -->
+          <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; align-items: center;">
+            <!-- Situation Selector -->
+            <select class="conversation-selector" id="situation-selector">
+              <option value="all">All Situations</option>
+            </select>
+
+            <!-- Conversation Selector -->
+            <select class="conversation-selector" id="conversation-selector">
+              <option value="0">Select Conversation</option>
+            </select>
+          </div>
 
           <!-- Speed Control -->
           <div class="speed-control" id="speed-control">
@@ -163,6 +171,10 @@
               value="3000"
             />
             <span id="speed-value" class="speed-value">3.0s</span>
+            <label class="ai-speed-toggle">
+              <input type="checkbox" id="ai-speed-toggle" />
+              <span class="ai-speed-label">AI speed</span>
+            </label>
           </div>
 
           <!-- Conversation Block with Navigation Buttons -->
@@ -443,6 +455,7 @@
     <script src="js/App.js"></script>
     <script src="js/learn-home.js"></script>
     <script src="js/dialogue-data.js"></script>
+    <script src="js/ai-speed-service.js"></script>
     <script src="js/dialogue.js"></script>
     <script src="js/utils.js"></script>
     <script src="js/pwa-install.js"></script>
